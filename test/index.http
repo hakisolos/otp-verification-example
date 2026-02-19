@@ -1,0 +1,16 @@
+POST http://localhost:3000/otp/generate
+Content-Type: application/json
+
+{
+    "email": "hakixer@gmail.com"
+}
+
+###
+
+POST http://localhost:3000/otp/verify
+Content-Type: application/json
+
+{
+    "email": "hakixer@gmail.com",
+    "code": "3503"
+}
